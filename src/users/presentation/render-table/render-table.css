@@ -1,0 +1,29 @@
+  table {
+      border-collapse: collapse;
+      width: 600px;
+      background-color: #fff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+      color: black;
+    }
+
+    th {
+      background-color: #2259d0;
+      color: black;
+      text-transform: uppercase;
+    }
+
+    tr:nth-child(even) {
+
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+
+      background-color: #f1f1f1;
+    }
